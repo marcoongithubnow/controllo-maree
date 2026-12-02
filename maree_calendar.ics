@@ -7,98 +7,114 @@ X-WR-CALNAME:Controllo Maree
 X-WR-TIMEZONE:Europe/Rome
 BEGIN:VEVENT
 UID:marea_2026_1@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261201T063000
-DTEND;TZID=Europe/Rome:20261201T070000
-SUMMARY:👑 Alta Marea (-0.38 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.38 m MSL.
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261203T013000
+DTEND;TZID=Europe/Rome:20261203T020000
+SUMMARY:👑 Alta Marea (-0.52 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.52 m MSL.
 END:VEVENT
 BEGIN:VEVENT
 UID:marea_2026_2@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261201T173000
-DTEND;TZID=Europe/Rome:20261201T180000
-SUMMARY:⚓ Bassa Marea (-0.64 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.64 m MSL.
-END:VEVENT
-BEGIN:VEVENT
-UID:marea_2026_3@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261202T073000
-DTEND;TZID=Europe/Rome:20261202T080000
-SUMMARY:👑 Alta Marea (-0.47 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.47 m MSL.
-END:VEVENT
-BEGIN:VEVENT
-UID:marea_2026_4@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261202T171500
-DTEND;TZID=Europe/Rome:20261202T174500
-SUMMARY:⚓ Bassa Marea (-0.71 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.71 m MSL.
-END:VEVENT
-BEGIN:VEVENT
-UID:marea_2026_5@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261203T010000
-DTEND;TZID=Europe/Rome:20261203T013000
-SUMMARY:👑 Alta Marea (-0.51 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.51 m MSL.
-END:VEVENT
-BEGIN:VEVENT
-UID:marea_2026_6@controllo_maree
-DTSTAMP:20261201T184638Z
+DTSTAMP:20261202T235737Z
 DTSTART;TZID=Europe/Rome:20261203T053000
 DTEND;TZID=Europe/Rome:20261203T060000
 SUMMARY:⚓ Bassa Marea (-0.54 m)
 DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.54 m MSL.
 END:VEVENT
 BEGIN:VEVENT
-UID:marea_2026_7@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261203T084500
-DTEND;TZID=Europe/Rome:20261203T091500
+UID:marea_2026_3@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261203T090000
+DTEND;TZID=Europe/Rome:20261203T093000
+SUMMARY:👑 Alta Marea (-0.53 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.53 m MSL.
+END:VEVENT
+BEGIN:VEVENT
+UID:marea_2026_4@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261203T170000
+DTEND;TZID=Europe/Rome:20261203T173000
+SUMMARY:⚓ Bassa Marea (-0.78 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.78 m MSL.
+END:VEVENT
+BEGIN:VEVENT
+UID:marea_2026_5@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261204T011500
+DTEND;TZID=Europe/Rome:20261204T014500
 SUMMARY:👑 Alta Marea (-0.52 m)
 DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.52 m MSL.
 END:VEVENT
 BEGIN:VEVENT
+UID:marea_2026_6@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261204T063000
+DTEND;TZID=Europe/Rome:20261204T070000
+SUMMARY:⚓ Bassa Marea (-0.58 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.58 m MSL.
+END:VEVENT
+BEGIN:VEVENT
+UID:marea_2026_7@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261204T090000
+DTEND;TZID=Europe/Rome:20261204T093000
+SUMMARY:👑 Alta Marea (-0.57 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.57 m MSL.
+END:VEVENT
+BEGIN:VEVENT
 UID:marea_2026_8@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261203T171500
-DTEND;TZID=Europe/Rome:20261203T174500
-SUMMARY:⚓ Bassa Marea (-0.76 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.76 m MSL.
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261204T173000
+DTEND;TZID=Europe/Rome:20261204T180000
+SUMMARY:⚓ Bassa Marea (-0.77 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.77 m MSL.
 END:VEVENT
 BEGIN:VEVENT
 UID:marea_2026_9@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261204T010000
-DTEND;TZID=Europe/Rome:20261204T013000
-SUMMARY:👑 Alta Marea (-0.51 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.51 m MSL.
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261205T020000
+DTEND;TZID=Europe/Rome:20261205T023000
+SUMMARY:👑 Alta Marea (-0.44 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.44 m MSL.
 END:VEVENT
 BEGIN:VEVENT
 UID:marea_2026_10@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261204T070000
-DTEND;TZID=Europe/Rome:20261204T073000
-SUMMARY:⚓ Bassa Marea (-0.56 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.56 m MSL.
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261205T073000
+DTEND;TZID=Europe/Rome:20261205T080000
+SUMMARY:⚓ Bassa Marea (-0.53 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.53 m MSL.
 END:VEVENT
 BEGIN:VEVENT
 UID:marea_2026_11@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261204T093000
-DTEND;TZID=Europe/Rome:20261204T100000
-SUMMARY:👑 Alta Marea (-0.55 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.55 m MSL.
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261205T094500
+DTEND;TZID=Europe/Rome:20261205T101500
+SUMMARY:👑 Alta Marea (-0.52 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.52 m MSL.
 END:VEVENT
 BEGIN:VEVENT
 UID:marea_2026_12@controllo_maree
-DTSTAMP:20261201T184638Z
-DTSTART;TZID=Europe/Rome:20261204T171500
-DTEND;TZID=Europe/Rome:20261204T174500
-SUMMARY:⚓ Bassa Marea (-0.76 m)
-DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.76 m MSL.
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261205T174500
+DTEND;TZID=Europe/Rome:20261205T181500
+SUMMARY:⚓ Bassa Marea (-0.71 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.71 m MSL.
+END:VEVENT
+BEGIN:VEVENT
+UID:marea_2026_13@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261206T021500
+DTEND;TZID=Europe/Rome:20261206T024500
+SUMMARY:👑 Alta Marea (-0.38 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.38 m MSL.
+END:VEVENT
+BEGIN:VEVENT
+UID:marea_2026_14@controllo_maree
+DTSTAMP:20261202T235737Z
+DTSTART;TZID=Europe/Rome:20261206T183000
+DTEND;TZID=Europe/Rome:20261206T190000
+SUMMARY:⚓ Bassa Marea (-0.75 m)
+DESCRIPTION:Picco reale calcolato al centro del flesso. Livello: -0.75 m MSL.
 END:VEVENT
 END:VCALENDAR
